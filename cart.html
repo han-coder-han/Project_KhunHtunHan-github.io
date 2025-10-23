@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <nav aria-label="Main navigation">
+        <div class="container nav">
+            <div class="logo">
+                <b><span class="bean">Bean</span><span class="boutique">Boutique</span>
+                    <i class="bi bi-cup-hot cuplogo"></i></b>
+            </div>
+            <a href="javascript:void(0)" class="icon" onclick="myFunction()" aria-label="Toggle navigation menu">
+                <i class="bi bi-list"></i>
+            </a>
+            <div class="nav-links" id="navlinks">
+                <a href="index.html" >Home</a>
+                <a href="products.html">Coffee Selection</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="events.html">Events</a>
+                <a href="offers.html">Subscriptions</a>
+                <a href="cart.html" class="active" aria-label="Shopping cart-current page"><i class="bi bi-cart4"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav Bar -->
+     <!-- Cart -->
+      <div class="cart-container">
+        <div class="container-cart">
+            <h1>Your Shopping Cart</h1>
+
+            <div class="cart-table-container">
+                <table class="cart-table" aria-label="Shopping cart items">
+                    <thead>
+                    <tr>
+                        <th >Product</th>
+                        <th >Price</th>
+                        <th >Quantity</th>
+                        <th >Total</th>
+                        <th >Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="cart-body">
+                        <!-- In JS -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="cart-actions">
+                <a href="products.html" class="btn" aria-label="Continue shopping for more products">Continue Shopping</a>
+                <button class="btn1" id="clear-cart" aria-label="Remove all item from cart">Clear Cart</button>
+            </div>
+            <div class="text-end">
+                <div class="muted" >Subtotal</div>
+                <h2>$ <span id="total">0.00</span></h2>
+                <button class="btn" id="checkout-btn" onclick="proceedToCheckout()"
+                aria-label="Proceed to checkout with your order">Proceed to Checkout</button>
+            </div>
+        </div>
+      </div>
+      <!-- Cart -->
+
+
+             <!-- Footer  -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="col">
+                <h4>Our Policy</h4>
+                <a href="" class="ftlink">Our Kalaw Story</a>
+                <a href="" class="ftlink">Coffee Philosophy</a>
+                <a href="" class="ftlink">Local Farmers</a>
+                <a href="" class="ftlink">Brewing Methods</a>
+                <a href="" class="ftlink">Contact Us</a>
+
+            </div>
+            <div class="col">
+                <h4>Quick Link</h4>
+                <a href="index.html" class="ftlink">Home</a>
+                <a href="products.html" class="ftlink">Coffee Selection</a>
+                <a href="equipment.html" class="ftlink">Equipment</a>
+                <a href="events.html" class="ftlink">Events</a>
+                <a href="offers.html" class="ftlink">Subscriptions</a>
+                <a href="cart.html" class="ftlink">Cart</a>
+            </div>
+            <div class="col">
+                <h4>Contact Information</h4>
+                <p>Hnee Pagoda Rd, Kalaw, Southern Shan State</p>
+                <p>09-123456789</p>
+                <a href="" class="ftlink">bean@bykalaw.com</a>
+            </div>
+            <div class="col">
+                <h4>Follow Us</h4>
+                <a href="" aria-label="Follow us on Facebook"><i class="bi bi-facebook fticons"></i></a>
+                <a href="" aria-label="Follow us on Instagram"><i class="bi bi-instagram fticons"></i></a>
+                <a href="" aria-label="Follow us on YouTube"><i class="bi bi-youtube fticons"></i></a>
+                <a href="" aria-label="Follow us on TikTok"><i class="bi bi-tiktok fticons"></i></a>
+                <a href="" aria-label="Follow us on Spotify"><i class="bi bi-spotify fticons"></i></a>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer -->
+         <!-- First Time Visitor Modal -->
+    <div id="discountModal" class="modal">
+        <div class="modal-content">
+            <span class="close">X</span>
+            <h2>Welcome to Bean Boutique!</h2>
+            <p>Get <strong>10% OFF</strong> your first purchase!</p>
+            <p>Sign up with your email to claim your exclusive discount.</p>
+            <input type="email" name="email" id="emailInput" placeholder="Enter your Email address" aria-label="Enter your email address for discount">
+
+            <button onclick="claimDiscount()">Claim My 10% Discount</button>
+        </div>
+    </div>
+    <!-- First Time Visitor Modal -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

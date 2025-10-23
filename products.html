@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Selection Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <nav aria-label="Main navigation">
+        <div class="container nav">
+            <div class="logo">
+                <b><span class="bean">Bean</span><span class="boutique">Boutique</span>
+                    <i class="bi bi-cup-hot cuplogo"></i></b>
+            </div>
+            <a href="javascript:void(0)" class="icon" onclick="myFunction()" aria-label="Toggle navigation menu">
+                <i class="bi bi-list"></i>
+            </a>
+            <div class="nav-links" id="navlinks">
+                <a href="index.html" >Home</a>
+                <a href="products.html" class="active">Coffee Selection</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="events.html">Events</a>
+                <a href="offers.html">Subscriptions</a>
+                <a href="cart.html" aria-label="Shopping Cart"><i class="bi bi-cart4"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav Bar -->
+    <!-- Slide 1 -->
+    <section class="events-head head1">
+        <div class="container">
+            <h1>Our Coffee Selection</h1>
+            <p>Discover our premium range of hot and cold beverages, teas, smoothies and desserts.</p>
+        </div>
+    </section>
+    <!-- Slide 1 -->
+    <!-- Hot Coffee -->
+    <section>
+        <div class="container-mainmenu">
+        <div class="search">
+            <input type="text" name="text" id="searchinput" placeholder="Enter name you want to search" aria-label="Search Coffee products by name">
+        </div>
+        <h2 class="menu">Hot Coffee</h2>
+        <hr>
+        <div class="row">
+            <div class="sixcol">
+                <img src="./Image/hot-americano.jpg" alt="Hot Americano">
+                <span class="hot-badge" ><i class="bi bi-fire"></i>Hot</span>
+                <h4>Hot Americano</h4>
+                <p><i>Bold espresso shots with hot water added.</i></p>
+                <p>$ 5</p>
+                <button class="btn add-to-cart" data-name="Hot Americano" data-price="5" aria-label="Add Hot Americano to cart for $ 5">Add to Cart</button>
+            </div>
+            <div class="sixcol">
+                <img src="./Image/hot-cappuccino.jpg" alt="Hot Cappuccino">
+                <h4>Hot Cappuccino</h4>
+                <p><i>Perfect espresso  with steamed milk foam.</i></p>
+                <p>$ 6</p>
+                <button class="btn add-to-cart" data-name="Hot Cappuccino" data-price="6" aria-label="Add Hot Cappuccino to cart for $ 6">Add to Cart</button>
+            </div>
+            <div class="sixcol">
+                <img src="./Image/hot-latte.jpg" alt="Hot Latte">
+                <h4>Hot Latte</h4>
+                <p><i>Smooth espresso blended perfectly with steamed milk.</i></p>
+                <p>$ 8</p>
+                <button class="btn add-to-cart" data-name="Hot Latte" data-price="8" aria-label="Add Hot Latte to cart for $ 8">Add to Cart</button>
+            </div>
+            <div class="sixcol">
+                <img src="./Image/hot-mocha.jpg" alt="Hot Mocha">
+                <h4>Hot Mocha</h4>
+                <p><i>Rich Chocolate, bold espresso silky smooth milk.</i></p>
+                <p>$ 7</p>
+                <button class="btn add-to-cart" data-name="Hot Mocha" data-price="7" aria-label="Add Hot Mocha to cart for $ 7">Add to Cart</button>
+            </div>
+            <div class="sixcol">
+                <img src="./Image/hot-espresso.jpg" alt="Hot Espresso">
+                <h4>Hot Espresso</h4>
+                <p><i>Strong & concentrated coffee shot.</i></p>
+                <p>$ 4</p>
+                <button class="btn add-to-cart" data-name="Hot Espresso" data-price="4" aria-label="Add Hot Espresso to cart for $ 4">Add to Cart</button>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Hot Coffee -->
+    <!-- Ice Coffee -->
+    <section>
+        <div class="container-mainmenu">
+
+            <h2 class="menu">Ice Coffee</h2>
+            <hr>
+            <div class="row">
+                <div class="sixcol">
+                    <img src="./Image/ice-americano.jpg" alt="Ice Americano">
+                    <h4>Ice Americano</h4>
+                    <p><i>Perfect espresso poured over ice and water.</i></p>
+                    <p>$ 6</p>
+                    <button class="btn add-to-cart" data-name="Ice Americano" data-price="6" aria-label="Add Ice Americano to cart for $ 6">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/ice-cappuccino.jpg" alt="Ice Cappuccino">
+                    <h4>Ice Cappuccino</h4>
+                    <p><i>Perfect espresso with steamed milk foam.</i></p>
+                    <p>$ 5</p>
+                    <button class="btn add-to-cart" data-name="Ice Cappuccino" data-price="5" aria-label="Add Ice Cappuccino to cart for $ 5">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/ice-latte.jpg" alt="Ice Latte">
+                    <span class="hot-badge" ><i class="bi bi-fire"></i>Hot</span>
+                    <h4>Ice Latte</h4>
+                    <p><i>Espresso,milk and ice blended smoothly.</i></p>
+                    <p>$ 8</p>
+                    <button class="btn add-to-cart" data-name="Ice Latte" data-price="8" aria-label="Add Ice latte to cart for $ 8">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/ice-mocha.jpg" alt="Ice Mocha">
+                    <h4>Ice Mocha</h4>
+                    <p><i>Chilled chocolate coffee delight, cool and creamy.</i></p>
+                    <p>$ 7</p>
+                    <button class="btn add-to-cart" data-name="Ice Mocha" data-price="7" aria-label="Add Ice Mocha to cart for $ 7">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/ice-espresso.webp" alt="Ice Espresso">
+                    <h4>Ice Espresso</h4>
+                    <p><i>Slow steeped coffee, smooth and refreshing.</i></p>
+                    <p>$ 4</p>
+                    <button class="btn add-to-cart" data-name="Ice Espresso" data-price="4" aria-label="Add Ice Espresso to cart for $ 4">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Ice Coffee -->
+    <!-- Tea Selection -->
+    <section>
+        <div class="container-mainmenu">
+            <h2 class="menu">Tea Selection</h2>
+            <hr>
+            <div class="row">
+                <div class="sixcol">
+                    <img src="./Image/tea-green.jpg" alt="Green Tea">
+                    <span class="hot-badge"><i class="bi bi-fire"></i>Hot</span>
+                    <h4>Green Tea</h4>
+                    <p><i>Japanese leaves brewed fresh daily.</i></p>
+                    <p>$ 7</p>
+                    <button class="btn add-to-cart" data-name="Green Tea" data-price="7"  aria-label="Add Green Tea to cart for $ 7">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/tea-black.jpg" alt="Black Tea">          
+                    <h4>Black Tea</h4>
+                    <p><i>Classic black tea with bergamot.</i></p>
+                    <p>$ 6</p>
+                    <button class="btn add-to-cart" data-name="Black Tea" data-price="6" aria-label="Add Black Tea to cart for $ 6">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/tea-oolong.jpg" alt="Oolong Tea">
+                    <h4>Oolong Tea</h4>
+                    <p><i>Soothing herbal tea for relaxation.</i></p>
+                    <p>$ 5</p>
+                    <button class="btn add-to-cart" data-name="Oolong Tea" data-price="5" aria-label="Add Oolong Tea to cart for $ 5">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/tea-white.webp" alt="White Tea">
+                    <h4>White Tea</h4>
+                    <p><i>Subtle,delicate,minimally processed tea.</i></p>
+                    <p>$ 4</p>
+                    <button class="btn add-to-cart" data-name="White Tea" data-price="4" aria-label="Add White Tea to cart for $ 4">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/tea-yellow.jpg" alt="Yellow Tea">                   
+                    <h4>Yellow Tea</h4>
+                    <p><i>Mellow,subtly sweet & rare tea.</i></p>
+                    <p>$ 8</p>
+                    <button class="btn add-to-cart" data-name="Yellow Tea" data-price="8" aria-label="Add Yellow Tea to cart for $ 8">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Tea Selection -->
+     <!-- Smoothies -->
+      <section>
+        <div class="container-mainmenu">
+            <h2 class="menu">Smoothies</h2>
+            <hr>
+            <div class="row">
+                <div class="sixcol">
+                    <img src="./Image/s-blueberryprotein.jpg" alt="Blueberry Protein">                   
+                    <h4>Blueberry Protein</h4>
+                    <p><i>Powerful blueberry flavored muscle fuel drink.</i></p>
+                    <p>$ 8</p>
+                    <button class="btn add-to-cart" data-name="Blueberry Protein" data-price="8" aria-label="Add Blueberry Protein Smoothie to cart for $8">Add to Cart</button>
+                </div>
+                 <div class="sixcol">
+                    <img src="./Image/s-mangoturmeric.jpg" alt="Mango Turmeric">                   
+                    <h4>Mango Turmeric</h4>
+                    <p><i>Tropical mango blended to perfection.</i></p>
+                    <p>$ 7</p>
+                    <button class="btn add-to-cart" data-name="Mango Turmeric" data-price="7" aria-label="Add Mango Turmeric Smoothie to cart for $7">Add to Cart</button>
+                </div>
+                 <div class="sixcol">
+                    <img src="./Image/s-raspberryyogurt.jpg" alt="Raspberries Yogurt">
+                    <span class="hot-badge" ><i class="bi bi-fire"></i>Hot</span>                   
+                    <h4>Raspberries-Y</h4>
+                    <p><i>Creamy yogurt blended with fresh raspberries..</i></p>
+                    <p>$ 9</p>
+                    <button class="btn add-to-cart" data-name="Raspberries Yogurt" data-price="9" aria-label="Add Raspberries Yogurt Smoothie to cart for $9">Add to Cart</button>
+                </div>
+                 <div class="sixcol">
+                    <img src="./Image/s-carrotcinamon.jpg" alt="Carrot Cinnamon">                   
+                    <h4>Carrot Cinnamon</h4>
+                    <p><i>Carrot cinnamon infused wellness brew.</i></p>
+                    <p>$ 6</p>
+                    <button class="btn add-to-cart" data-name="Carrot Cinnamon" data-price="6" aria-label="Add Carrot Cinnamon Smoothie to cart for $6">Add to Cart</button>
+                </div>
+                 <div class="sixcol">
+                    <img src="./Image/s-creamygreen.jpg" alt="Creamy Green">                   
+                    <h4>Creamy Green</h4>
+                    <p><i>Healthy creamy green vegetable protein shake.</i></p>
+                    <p>$ 7</p>
+                    <button class="btn add-to-cart" data-name="Creamy Green" data-price="7" aria-label="Add Creamy Green Smoothie to cart for $7">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+      </section>
+      <!-- Smoothies -->
+       <!-- Desserts -->
+        <section>
+            <div class="container-mainmenu">
+                <h2 class="menu">Desserts</h2>
+                <hr>
+                <div class="row">
+                    <div class="sixcol">
+                        <img src="./Image/c-redvelvetcake.webp" alt="Red Velvet">
+                        <h4>Red Velvet</h4>
+                        <p><i>Rich, Crimson, cream cheese.</i></p>
+                        <p>$ 8</p>
+                        <button class="btn add-to-cart" data-name="Red Velvet" data-price="8" aria-label="Add Red Velvet cake to cart for $8">Add to Cart</button>
+                    </div>
+                    <div class="sixcol">
+                        <img src="./Image/c-tiramisu.webp" alt="Tiramisu">
+                        <span class="hot-badge"><i class="bi bi-fire"></i>Hot</span>
+                        <h4>Tiramisu</h4>
+                        <p><i>Coffee, mascarpone, cocoa, bread coffee.</i></p>
+                        <p>$ 9</p>
+                        <button class="btn add-to-cart" data-name="Tiramisu" data-price="9" aria-label="Add Tiramisu cake to cart for $9">Add to Cart</button>
+                    </div>
+                    <div class="sixcol">
+                        <img src="./Image/c-carrortcake.jpg" alt="Carrot Cake">
+                        <h4>Carrot Cake</h4>
+                        <p><i>Moist spiced carrort dessert.</i></p>
+                        <p>$ 7</p>
+                        <button class="btn add-to-cart" data-name="Carrot Cake" data-price="7" aria-label="Add Carrot cake to cart for $7">Add to Cart</button>
+                    </div>
+                    <div class="sixcol">
+                        <img src="./Image/c-cheesecake.webp" alt="Cheese cake">
+                        <h4>Cheese cake</h4>
+                        <p><i>Creamy New York style,berry topping</i></p>
+                        <p>$ 10</p>
+                        <button class="btn add-to-cart" data-name="Cheese cake" data-price="10" aria-label="Add Cheese cake to cart for $10">Add to Cart</button>
+                    </div>
+                    <div class="sixcol">
+                        <img src="./Image/c-chocolatcake.webp" alt="Chocolate Cake">
+                        <h4>Chocolate Cake</h4>
+                        <p><i>Moist layers with chocolate frosting.</i></p>
+                        <p>$ 9</p>
+                        <button class="btn add-to-cart" data-name="Chocolate Cake" data-price="9" aria-label="Add Chocolate cake to cart for $9">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Desserts -->
+              <!-- Roasted Coffee -->
+      
+       <section>
+        <div class="container-mainmenu">
+            <h2 class="menu">Roasted Coffee Beans</h2>
+            <hr>
+            <div class="row">
+                <div class="sixcol">
+                    <img src="./Image/b-breakfastblend1.jpg" alt="Breakfast Blend">
+                    <h3>Breakfast Blend</h3>
+                    <p><i>Light roast with bright citrus notes</i></p>
+                    <p><strong>$ 50</strong></p>
+                    <button class="btn add-to-cart" data-name="Breakfast Blend" data-price="50" aria-label="Add Breakfast Blend coffee beans to cart fro $50">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/b-originkalaw2.jpg" alt="Origin Kalaw">
+                    <h3>Origin Kalaw</h3>
+                    <p><i>Single origin beans from local farms</i></p>
+                    <p><strong>$ 45</strong></p>
+                    <button class="btn add-to-cart" data-name="Origin Kalaw" data-price="45" aria-label="Add Origin Kalaw coffee beans to cart fro $45">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/b-houseblend3.webp" alt="House Blend">
+                    <h3>House Blend</h3>
+                    <p><i>Signature balanced medium roast</i></p>
+                    <p><strong>$ 40</strong></p>
+                    <button class="btn add-to-cart" data-name="House Blend" data-price="40" aria-label="Add House Blend coffee beans to cart fro $40">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/b-iceblend4.jpg" alt="Ice Blend">
+                    <h3>Ice Blend</h3>
+                    <p><i>Specially roasted for cold brewing</i></p>
+                    <p><strong>$ 35</strong></p>
+                    <button class="btn add-to-cart" data-name="Ice Blend" data-price="35" aria-label="Add Ice Blend coffee beans to cart fro $35">Add to Cart</button>
+                </div>
+                <div class="sixcol">
+                    <img src="./Image/b-instantcoffee5.jpg" alt="Instant Coffee Mix">
+                    <span class="hot-badge"><i class="bi bi-fire"></i>Hot</span>
+                    <h3>Instant Coffee</h3>
+                    <p><i>Instant Coffee is always good idea.</i></p>
+                    <p><strong>$ 30</strong></p>
+                    <button class="btn add-to-cart" data-name="Instant Coffee" data-price="30" aria-label="Add Instant coffee beans to cart fro $30">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+       </section>
+       <!-- Roasted Coffee -->
+        <!-- Go to Cart -->
+         <section style="text-align: center; padding: 40px 0px;">
+            <h2>View your cart and complete your order</h2>
+            <a href="cart.html" class="btn" aria-label="Go to shopping cart to complete order">Go to Cart</a>
+         </section>
+
+     <!-- Footer  -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="col">
+                <h4>Our Policy</h4>
+                <a href="" class="ftlink">Our Kalaw Story</a>
+                <a href="" class="ftlink">Coffee Philosophy</a>
+                <a href="" class="ftlink">Local Farmers</a>
+                <a href="" class="ftlink">Brewing Methods</a>
+                <a href="" class="ftlink">Contact Us</a>
+
+            </div>
+            <div class="col">
+                <h4>Quick Link</h4>
+                <a href="index.html" class="ftlink">Home</a>
+                <a href="products.html" class="ftlink">Coffee Selection</a>
+                <a href="equipment.html" class="ftlink">Equipment</a>
+                <a href="events.html" class="ftlink">Events</a>
+                <a href="offers.html" class="ftlink">Subscriptions</a>
+                <a href="cart.html" class="ftlink">Cart</a>
+            </div>
+            <div class="col">
+                <h4>Contact Information</h4>
+                <p>Hnee Pagoda Rd, Kalaw, Southern Shan State</p>
+                <p>09-123456789</p>
+                <a href="" class="ftlink">bean@bykalaw.com</a>
+            </div>
+            <div class="col">
+                <h4>Follow Us</h4>
+                <a href="" aria-label="Follow us on Facebook"><i class="bi bi-facebook fticons"></i></a>
+                <a href="" aria-label="Follow us on Instagram"><i class="bi bi-instagram fticons"></i></a>
+                <a href="" aria-label="Follow us on YouTube"><i class="bi bi-youtube fticons"></i></a>
+                <a href="" aria-label="Follow us on TikTok"><i class="bi bi-tiktok fticons"></i></a>
+                <a href="" aria-label="Follow us on Spotify"><i class="bi bi-spotify fticons"></i></a>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer -->
+         <!-- First Time Visitor Modal -->
+    <div id="discountModal" class="modal">
+        <div class="modal-content">
+            <span class="close">X</span>
+            <h2>Welcome to Bean Boutique!</h2>
+            <p>Get <strong>10% OFF</strong> your first purchase!</p>
+            <p>Sign up with your email to claim your exclusive discount.</p>
+            <input type="email" name="email" id="emailInput" placeholder="Enter your Email address" aria-label="Enter your email address for discount">
+
+            <button onclick="claimDiscount()">Claim My 10% Discount</button>
+        </div>
+    </div>
+    <!-- First Time Visitor Modal -->
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

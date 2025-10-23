@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events and WorkshopsPage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <nav aria-label="main navigation">
+        <div class="container nav">
+            <div class="logo">
+                <b><span class="bean">Bean</span><span class="boutique">Boutique</span>
+                    <i class="bi bi-cup-hot cuplogo"></i></b>
+            </div>
+            <a href="javascript:void(0)" class="icon" onclick="myFunction()" aria-label="Toggle navigation menu">
+                <i class="bi bi-list"></i>
+            </a>
+            <div class="nav-links" id="navlinks">
+                <a href="index.html" >Home</a>
+                <a href="products.html">Coffee Selection</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="events.html" class="active">Events</a>
+                <a href="offers.html">Subscriptions</a>
+                <a href="cart.html" aria-label="Shopping Cart"><i class="bi bi-cart4"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav Bar -->
+    <!-- Slide 1 -->
+    <section class="events-head" aria-label="Events introduction">
+        <div class="container">
+            <h1>Events & Workshops</h1>
+            <p>Join us for special events, workshops and discover what our customers love about Bean Boutique.</p>
+        </div>
+    </section>
+    <!-- Slide 1 -->
+     <!-- Event -->
+      <section class="events-list" aria-label="Weekly events listing">
+        <div class="container">
+            <h2>Weekly Events</h2>
+            <div class="events-row">
+                <div class="event-card">
+                    <div class="event-media">
+                        <img src="./Image/e-friday.jpg" alt="Friday Night Live">
+                        <span class="event-badge">Friday</span>
+                    </div>
+                    <div class="event-body">
+                        <h3>Friday Night Live</h3>
+                        <p class="muted">Live music band every Friday evening. Enjoy acoustic and indie sets from local artists in our cozy atmosphere.</p>
+                        <p><strong>Time:</strong> 7:00 PM - 10:00 PM</p>
+                        <button class="btn" onclick="registerEvent('Friday Night Live')"
+                        aria-label="Register for Friday Night Live music event from 7:00 PM to 10:00 PM">Register Now</button>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-media">
+                        <img src="./Image/e-saturday.jpg" alt="Morning Buffet Set">
+                        <span class="event-badge">Saturday</span>
+                    </div>
+                    <div class="event-body">
+                        <h3>Morning Buffet Set</h3>
+                        <p class="muted">Saturday morning buffet set - premium coffee paired with breakfast items. Great start to your weekend.</p>
+                        <p><strong>Time:</strong> 8:00 AM - 11:30 AM</p>
+                        <button class="btn" onclick="registerEvent('Morning Buffet Set')"
+                        aria-label="Register for Saturday Morning Buffet Set from 8:00 AM to 11:30 AM">Register Now</button>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-media">
+                        <img src="./Image/e-sunday.jpg" alt="Sunday Special Discount">
+                        <span class="event-badge" >Sunday</span>
+                    </div>
+                    <div class="event-body">
+                        <h3>Sunday Special - 10% Off</h3>
+                        <p class="muted">Enjoy 10% off on all orders every Sunday. Perfect for a relaxed coffee day with friends and family</p>
+                        <p><strong>Notes:</strong> Discount applied at checkout automatically.</p>
+                        <a href="products.html" class="btn"
+                        aria-label="View Menu for Sunday special discount">View Menu</a>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-media">
+                        <img src="./Image/e-latteart.jpeg" alt="Latte Art Class">
+                        <span class="event-badge" >Monday</span>
+                    </div>
+                    <div class="event-body">
+                        <h3>Latte Art Class</h3>
+                        <p class="muted">Master the art of latte design. Learn basic patterns and techniques to create beautiful coffee art at home.</p>
+                        <p><strong>Time:</strong> 5:00 PM - 7:00  PM</p>
+                        <button class="btn" onclick="registerEvent('Latte Art Class')"
+                        aria-label="Register for latte Art Class on Monday from 5:00 PM to 7:00 PM">Register Now</button>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-media">
+                        <img src="./Image/e-christmas.jpg" alt="Christams and New Year">
+                        <span class="event-badge" >Up Coming Event</span>
+                    </div>
+                    <div class="event-body">
+                        <h3>Christmas and New Year Event</h3>
+                        <p class="muted">Celebrate with special Christmas blends and New Year promotions. Enjoy festive decorations and exclusive holiday treats.</p>
+                        <p><strong>Date :</strong>December 20th - January 5th</p>
+                        <button class="btn" onclick="registerEvent('Christmas and New Year Event')"
+                        aria-label="Register for Christmas and New year Event from December 20th to January 5th">Register Now</button>
+                    </div>
+                </div>
+            </div>
+
+
+             <div class="birthday-card">
+            <h3>Birthday Special Offer</h3>
+            <p class="muted">Get <strong>15% off</strong> on your order during your birthday month. Plus, free mini birthday cake with any coffee purchase!</p>
+            <button class="btn" onclick="registerEvent('Birthday Special')"
+            aria-label="Book a birthday celebration with 15% discount and free mini cake">Book a Celebration</button>
+        </div>
+
+        <div class="event-box">
+            <h3>Event Registration</h3>
+            <form id="eventRegistrationForm" aria-label="Event Register Form">
+                <input type="text" name="firstName" id="firstName" placeholder="First Name" class="form-control" required  aria-label="Enter your first name">
+                <input type="text" name="lastName" id="lastName" placeholder="Last Name" class="form-control" required aria-label="Enter your last name">
+                <input type="email" name="email" id="email" placeholder="Email" class="form-control" required aria-label="Enter your email address">
+                <input type="text" name="eventName" id="eventName" placeholder="Event Name" class="form-control" aria-label="Enter your event name you want to register for">
+                <textarea name="note" id="note" class="form-control" rows="3" placeholder="Additional Note" aria-label="Enter any additional notes for your event registration"></textarea>
+                <button type="submit" class="btn" aria-label="Sumbit event registration form">Submit Registration</button>
+            </form>
+        </div>
+        </div>
+      </section>
+      <!-- Event -->
+
+         <!-- Footer  -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="col">
+                <h4>Our Policy</h4>
+                <a href="" class="ftlink">Our Kalaw Story</a>
+                <a href="" class="ftlink">Coffee Philosophy</a>
+                <a href="" class="ftlink">Local Farmers</a>
+                <a href="" class="ftlink">Brewing Methods</a>
+                <a href="" class="ftlink">Contact Us</a>
+
+            </div>
+            <div class="col">
+                <h4>Quick Link</h4>
+                <a href="index.html" class="ftlink">Home</a>
+                <a href="products.html" class="ftlink">Coffee Selection</a>
+                <a href="equipment.html" class="ftlink">Equipment</a>
+                <a href="events.html" class="ftlink">Events</a>
+                <a href="offers.html" class="ftlink">Subscriptions</a>
+                <a href="cart.html" class="ftlink">Cart</a>
+            </div>
+            <div class="col">
+                <h4>Contact Information</h4>
+                <p>Hnee Pagoda Rd, Kalaw, Southern Shan State</p>
+                <p>09-123456789</p>
+                <a href="" class="ftlink">bean@bykalaw.com</a>
+            </div>
+            <div class="col">
+                <h4>Follow Us</h4>
+                <a href="" aria-label="Follow us on Facebook"><i class="bi bi-facebook fticons"></i></a>
+                <a href="" aria-label="Follow us on Instagram"><i class="bi bi-instagram fticons"></i></a>
+                <a href="" aria-label="Follow us on YouTube"><i class="bi bi-youtube fticons"></i></a>
+                <a href="" aria-label="Follow us on TikTok"><i class="bi bi-tiktok fticons"></i></a>
+                <a href="" aria-label="Follow us on Spotify"><i class="bi bi-spotify fticons"></i></a>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer -->
+         <!-- First Time Visitor Modal -->
+    <div id="discountModal" class="modal">
+        <div class="modal-content">
+            <span class="close" >X</span>
+            <h2>Welcome to Bean Boutique!</h2>
+            <p>Get <strong>10% OFF</strong> your first purchase!</p>
+            <p>Sign up with your email to claim your exclusive discount.</p>
+            <input type="email" name="email" id="emailInput" placeholder="Enter your Email address" aria-label="Enter your email address for discount">
+
+            <button onclick="claimDiscount()">Claim My 10% Discount</button>
+        </div>
+    </div>
+    <!-- First Time Visitor Modal -->
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

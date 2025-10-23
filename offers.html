@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription and Offers Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <nav aria-label="Main navigation">
+        <div class="container nav">
+            <div class="logo">
+                <b><span class="bean">Bean</span><span class="boutique">Boutique</span>
+                    <i class="bi bi-cup-hot cuplogo"></i></b>
+            </div>
+            <a href="javascript:void(0)" class="icon" onclick="myFunction()" aria-label="Toggle navigation menu">
+                <i class="bi bi-list"></i>
+            </a>
+            <div class="nav-links" id="navlinks">
+                <a href="index.html" >Home</a>
+                <a href="products.html">Coffee Selection</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="events.html">Events</a>
+                <a href="offers.html" class="active">Subscriptions</a>
+                <a href="cart.html" aria-label="Shopping Cart"><i class="bi bi-cart4"></i></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav Bar -->
+    <!-- Slide 1 -->
+    <section class="events-head head3">
+        <div class="container">
+            <h1>Subscriptions & Special Offers</h1>
+            <p>Enjoy exclusive benefits with our subscription plans and limited time promotions.</p>
+        </div>
+    </section>
+    <!-- Slide 1 -->
+    <!-- Subscription Plans -->
+     <section class="plans" aria-label="Coffee subscription plans">
+        <div class="container-mainmenu">
+            <h2>Coffee Subscription Plans</h2>
+            <p>Get your favorite coffee delivered regulary and save with our subscription service.</p>
+
+            <div class="row plan-row">
+                <div class="col-lg-2 plan-card">
+                    <img src="./Image/offer-lv.jpg" alt="Starter LV plan">
+                    <h3>Starter LV Plan</h3>
+                    <p> 1 bag of coffee per month</p>
+                    <p><strong>$ 100</strong></p>
+                    <ul>
+                        <li>Free delivery</li>
+                        <li>Choose your blend</li>
+                        <li>Pause anytime</li>
+                        <li>5% off all purchases</li>
+                        
+                    </ul>
+                    <button class="btn subscribe-btn" data-plan="Starter LV plan"
+                    aria-label="Subscribe to starter LV plan-1 bag of coffee per month for $ 100">Subscribe Now</button>
+                </div>
+                <div class="col-lg-2 plan-card">
+                    <img src="./Image/offer-dior.jpg" alt="Regular Dior Plan">
+                    <h3>Regular Dior Plan</h3>
+                    <p> 2 bags of coffee per month</p>
+                    <p><strong>$ 150</strong></p>
+                    <ul>
+                        <li>Free delivery</li>
+                        <li>Choose your blend</li>
+                        <li>Pause anytime</li>
+                        <li>5% off all purchases</li>
+                        <li>Free Monthly tasting</li>
+                        
+                    </ul>
+                    <button class="btn subscribe-btn" data-plan="Regular Dior Plan"
+                    aria-label="Subscribe to regular Dior plan-2 bag of coffee per month for $ 150">Subscribe Now</button>
+                </div>
+                <div class="col-lg-2 plan-card">
+                    <img src="./Image/offer-chanel.avif" alt="Premium Chanel Plan">
+                    <h3>Premium Chanel Plan</h3>
+                    <p> 4 bags of coffee per month</p>
+                    <p><strong>$ 200</strong></p>
+                    <ul>
+                        <li>Free delivery</li>
+                        <li>Choose your blend</li>
+                        <li>15% off equipment</li>
+                        <li>Free workshops</li>
+                        <li>Early access to new blends</li>
+                        <li>Personalized brewing guide</li>
+                    </ul>
+                    <button class="btn subscribe-btn" data-plan="Premium Chanel Plan"
+                    aria-label="Subscribe to Premium Chanel plan-4 bag of coffee per month for $ 200">Subscribe Now</button>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!-- subscription Plans -->
+      <!-- Offer -->
+       <section class="offer-head" aria-label="Current specail Offers">
+        <div class="container-mainmenu">
+            <h2>Current Special Offers</h2>
+            <div class="row">
+                <div class="col-lg-2">
+                    <div class="box1">
+                        <i class="bi bi-gift-fill" aria-hidden="true"></i>
+                        <h3>Student Discount</h3>
+                        <p>15% off for student with valid ID</p>
+                        <p class="muted">Available every day</p>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="box1">
+                        <i class="bi bi-people-fill" aria-hidden="true"></i>
+                        <h3>Group Discount</h3>
+                        <p>10% off for group of 5 or more</p>
+                        <p class="muted">Perfect for meetings</p>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="box1">
+                        <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+                        <h3>Loyalty Program</h3>
+                        <p>Earn 1 point per $1 spent</p>
+                        <p class="muted">Redeem for free drinks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section>
+       <!-- Offer -->
+        <!-- Subscription Form -->
+         <section class="contact" aria-label="Subscription form section">
+            <div class="container">
+                <div class="contact-text">
+                    <h2>Start Your Subscription</h2>
+                    <p>Fill out the form below to start your coffee subscription or ask about our current offers.</p>
+                    <div class="box1">
+                        <h3>Subscription Form</h3>
+                        <form id="subscriptionForm" aria-label="Coffee subscription registration form">
+                        <input type="text" name="name" id="sub-name" placeholder="Full Name" class="form-control" required aria-label="Enter your full name">
+                        <input type="email" name="email" id="sub-email" placeholder="Email Address" class="form-control" required aria-label="Enter your email address">
+                        <input type="tel" name="phone" id="sub-phone" placeholder="Phone Number" class="form-control" required aria-label="Enter your phone number">
+                        <select name="plan" id="sub-plan" class="form-control" required aria-label="Choose a Subscription Plan">
+                            <option value="">Choose a Subscription Plan</option>
+                            <option value="Starter LV Plan">Starter LV Plan</option>
+                            <option value="Regular Dior Plan">Regular Dior Plan</option>
+                            <option value="Premium ChanelPlan">Premium Chanel Plan</option>
+                        </select>
+                            <textarea name="note" id="sub-note" placeholder="Special requests" class="form-control" rows="3" aria-label="Enter any special requests for your subscription"></textarea>
+                            <button type="submit" class="btn" aria-label="Start Coffee subscription">Start Subscription</button>
+                        </form>
+                    </div>
+                      
+                   
+                </div>
+            </div>
+         </section>
+         <!-- Subscription Form -->
+
+
+            <!-- Footer  -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="col">
+                <h4>Our Policy</h4>
+                <a href="" class="ftlink">Our Kalaw Story</a>
+                <a href="" class="ftlink">Coffee Philosophy</a>
+                <a href="" class="ftlink">Local Farmers</a>
+                <a href="" class="ftlink">Brewing Methods</a>
+                <a href="" class="ftlink">Contact Us</a>
+
+            </div>
+            <div class="col">
+                <h4>Quick Link</h4>
+                <a href="index.html" class="ftlink">Home</a>
+                <a href="products.html" class="ftlink">Coffee Selection</a>
+                <a href="equipment.html" class="ftlink">Equipment</a>
+                <a href="events.html" class="ftlink">Events</a>
+                <a href="offers.html" class="ftlink">Subscriptions</a>
+                <a href="cart.html" class="ftlink">Cart</a>
+            </div>
+            <div class="col">
+                <h4>Contact Information</h4>
+                <p>Hnee Pagoda Rd, Kalaw, Southern Shan State</p>
+                <p>09-123456789</p>
+                <a href="" class="ftlink">bean@bykalaw.com</a>
+            </div>
+            <div class="col">
+                <h4>Follow Us</h4>
+                <a href="" aria-label="Follow us on Facebook"><i class="bi bi-facebook fticons"></i></a>
+                <a href="" aria-label="Follow us on Instagram"><i class="bi bi-instagram fticons"></i></a>
+                <a href="" aria-label="Follow us on YouTube"><i class="bi bi-youtube fticons"></i></a>
+                <a href="" aria-label="Follow us on TikTok"><i class="bi bi-tiktok fticons"></i></a>
+                <a href="" aria-label="Follow us on Spotify"><i class="bi bi-spotify fticons"></i></a>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer -->
+         <!-- First Time Visitor Modal -->
+    <div id="discountModal" class="modal">
+        <div class="modal-content">
+            <span class="close" >X</span>
+            <h2>Welcome to Bean Boutique!</h2>
+            <p>Get <strong>10% OFF</strong> your first purchase!</p>
+            <p>Sign up with your email to claim your exclusive discount.</p>
+            <input type="email" name="email" id="emailInput" placeholder="Enter your Email address" aria-label="Enter your email address for discount">
+
+            <button onclick="claimDiscount()">Claim My 10% Discount</button>
+        </div>
+    </div>
+    <!-- First Time Visitor Modal -->
+
+    <script src="script.js"></script>
+
+    
+
+
+</body>
+
+</html>
